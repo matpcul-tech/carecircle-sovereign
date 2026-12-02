@@ -126,7 +126,7 @@ export default function LandingPage() {
         <FadeIn>
           <div style={{ display:'inline-flex', alignItems:'center', gap:8, padding:'7px 18px', borderRadius:24, background:'rgba(123,200,160,.08)', border:'1px solid rgba(123,200,160,.2)', fontSize:12, fontWeight:700, color:'#7BC8A0', marginBottom:28, fontFamily:T, letterSpacing:1, textTransform:'uppercase' }}>
             <div style={{ width:7, height:7, borderRadius:'50%', background:'#4ade80', animation:'pulse-dot 2s infinite' }}/>
-            Free for Chickasaw families served by the Nation
+            Free for families · Built for Chickasaw elder households
           </div>
         </FadeIn>
         <FadeIn delay={0.1}>
@@ -152,7 +152,7 @@ export default function LandingPage() {
         </FadeIn>
         <FadeIn delay={0.4}>
           <div style={{ display:'flex', flexWrap:'wrap', justifyContent:'center', gap:24 }}>
-            {[['🛡️','Sovereign Shield on'],['🏛️','Data stays with the Nation'],['📱','Works on any phone'],['👪','Share with family']].map(([ico,text],i)=>(
+            {[['🛡️','Sovereign Shield on'],['🏛️','Built so data stays with the Nation'],['📱','Works on any phone'],['👪','Share with family']].map(([ico,text],i)=>(
               <div key={i} style={{ display:'flex', alignItems:'center', gap:7, fontSize:13, color:'#A8B8C8' }}>
                 <span>{ico}</span><span>{text}</span>
               </div>
@@ -244,14 +244,14 @@ export default function LandingPage() {
             <div style={{ fontFamily:T, fontSize:10, color:'#7BC8A0', textTransform:'uppercase', letterSpacing:3, marginBottom:12 }}>Who It Is For</div>
             <h2 style={{ fontFamily:P, fontSize:'clamp(26px,4vw,42px)', fontWeight:300, lineHeight:1.2, marginBottom:16, color:'#F4EDE1' }}>Built for families just like yours</h2>
             <p style={{ fontSize:16, lineHeight:1.75, color:'#A8B8C8', maxWidth:580, marginBottom:48 }}>
-              CareCircle Sovereign Edition is designed for Chickasaw families managing the care of an elder or loved one served by the Nation. It is completely free to use.
+              CareCircle Sovereign Edition is designed for Chickasaw families managing the care of an elder or loved one. It is free for families.
             </p>
           </FadeIn>
           <div className="who-grid" style={{ display:'grid', gridTemplateColumns:'repeat(3,1fr)', gap:20, marginBottom:40 }}>
             {[
               { ico:'👵', title:'Caring for a parent', desc:'Mom has diabetes and high blood pressure. She sees three different doctors and takes six medications. CareCircle keeps it all in one place so nothing falls through the cracks.', color:'#7BC8A0' },
               { ico:'👨‍👩‍👧', title:'Families spread out', desc:"You live two hours away. Your sister lives across the country. CareCircle keeps everyone on the same page without the group chat chaos.", color:'#8060cc' },
-              { ico:'🏥', title:'Chickasaw Nation patients', desc:'If your elder is a Chikasha Health OS patient, CareCircle shows the family the same live picture the elder sees, and alerts reach the family the moment a threshold is crossed.', color:'#4ade80' },
+              { ico:'🏥', title:'Chikasha Health OS users', desc:'If your elder uses Chikasha Health OS, CareCircle shows the family the same live picture the elder sees, and alerts reach the family the moment a threshold is crossed.', color:'#4ade80' },
             ].map((w,i)=>(
               <FadeIn key={i} delay={i*0.1}>
                 <div style={{ background:'rgba(255,255,255,.04)', border:`1px solid ${w.color}25`, borderRadius:18, padding:28, textAlign:'center' }}>
@@ -292,7 +292,7 @@ export default function LandingPage() {
         </FadeIn>
         <FadeIn delay={0.1}>
           <p style={{ fontSize:17, color:'#A8B8C8', maxWidth:480, margin:'0 auto 36px', lineHeight:1.7, position:'relative' }}>
-            Free for every Chickasaw family served by the Nation. No credit card. No signup fees. Just help.
+            Free for every family. No credit card. No signup fees. Just help.
           </p>
         </FadeIn>
         <FadeIn delay={0.2}>
@@ -305,7 +305,7 @@ export default function LandingPage() {
             </a>
           </div>
           <div style={{ fontFamily:T, fontSize:10, color:'#A8B8C8', marginTop:16, letterSpacing:1, position:'relative' }}>
-            Free for Chickasaw families · Data stays with the Nation · Works on any device
+            Free for families · Built so data stays with the Nation · Works on any device
           </div>
         </FadeIn>
       </section>
@@ -329,6 +329,10 @@ export default function LandingPage() {
             ))}
           </div>
         </div>
+        <p style={{ maxWidth:1100, margin:'20px auto 0', fontSize:12, lineHeight:1.6, color:'#A8B8C8' }}>
+          CareCircle Sovereign Edition is built by Sovereign Shield Technologies LLC, an independent company. It is not offered by, endorsed by or affiliated with the Chickasaw Nation. It is not a medical record, medical advice or an emergency service.{' '}
+          <a href="https://www.sovereignshieldtechnologies.com/carecircle" style={{ color:'#7BC8A0' }}>Read the CareCircle facts: data, status and what it is not</a>.
+        </p>
       </footer>
     </div>
   );
